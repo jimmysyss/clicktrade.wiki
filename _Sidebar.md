@@ -1,3 +1,52 @@
+# User Manual
+
+- [Getting Started](./User-Getting-Started.md)
+- [Dashboard & Portfolio](./User-Dashboard-Portfolio.md)
+
+## Placing Orders
+- [Create an Order](./User-Create-Order.md)
+- [Order Types & Validity](./User-Order-Types.md)
+- [Pre-Trade Compliance Checks](./User-Pre-Trade-Compliance.md)
+
+## Trading & Execution
+- [Order Status & Tracking](./User-Order-Status.md)
+- [Trade Confirmations](./User-Trade-Confirmations.md)
+- [Amend & Cancel Orders](./User-Amend-Cancel.md)
+
+## Statements & Reports
+- [Account Statements](./User-Account-Statements.md)
+- [Tax Reporting](./User-Tax-Reporting.md)
+- [Performance Reports](./User-Performance-Reports.md)
+
+## Account & Settings
+- [Profile & KYC](./User-Profile-KYC.md)
+- [Beneficiaries](./User-Beneficiaries.md)
+- [Notifications & Alerts](./User-Notifications.md)
+
+# Business Functional Specification
+
+- [Overview](./Business-Functional-Overview.md)
+
+## Pre-Trade
+- [Client Onboarding & KYC](./Biz-Pre-Trade-Client-Onboarding.md)
+- [Portfolio & Position Management](./Biz-Pre-Trade-Portfolio.md)
+- [Order Entry & Validation](./Biz-Pre-Trade-Order-Entry.md)
+- [Compliance & Pre-Trade Checks](./Biz-Pre-Trade-Compliance.md)
+- [Pricing & RFQ](./Biz-Pre-Trade-Pricing-RFQ.md)
+
+## At-Trade
+- [Order Routing & Execution](./Biz-At-Trade-Order-Routing.md)
+- [Trade Capture & Confirmation](./Biz-At-Trade-Trade-Capture.md)
+- [Allocation & Block Trades](./Biz-At-Trade-Allocation.md)
+- [Post-Trade Handoff](./Biz-At-Trade-Handoff.md)
+
+## Post-Trade
+- [Settlement & Custody](./Biz-Post-Trade-Settlement.md)
+- [Corporate Actions](./Biz-Post-Trade-Corporate-Actions.md)
+- [Fees & Billing](./Biz-Post-Trade-Fees-Billing.md)
+- [Reporting & Statements](./Biz-Post-Trade-Reporting.md)
+- [Reconciliation](./Biz-Post-Trade-Reconciliation.md)
+
 # Technical Architecture Specification
 
 - [Overview](./Technical-Architecture-Overview.md)
@@ -44,30 +93,6 @@
 - [Alerting & Incident Response](./Ops-Alerting.md)
 - [Runbooks](./Ops-Runbooks.md)
 - [Disaster Recovery & Backup](./Ops-Disaster-Recovery.md)
-
-# Business Functional Specification
-
-- [Overview](./Business-Functional-Overview.md)
-
-## Pre-Trade
-- [Client Onboarding & KYC](./Biz-Pre-Trade-Client-Onboarding.md)
-- [Portfolio & Position Management](./Biz-Pre-Trade-Portfolio.md)
-- [Order Entry & Validation](./Biz-Pre-Trade-Order-Entry.md)
-- [Compliance & Pre-Trade Checks](./Biz-Pre-Trade-Compliance.md)
-- [Pricing & RFQ](./Biz-Pre-Trade-Pricing-RFQ.md)
-
-## At-Trade
-- [Order Routing & Execution](./Biz-At-Trade-Order-Routing.md)
-- [Trade Capture & Confirmation](./Biz-At-Trade-Trade-Capture.md)
-- [Allocation & Block Trades](./Biz-At-Trade-Allocation.md)
-- [Post-Trade Handoff](./Biz-At-Trade-Handoff.md)
-
-## Post-Trade
-- [Settlement & Custody](./Biz-Post-Trade-Settlement.md)
-- [Corporate Actions](./Biz-Post-Trade-Corporate-Actions.md)
-- [Fees & Billing](./Biz-Post-Trade-Fees-Billing.md)
-- [Reporting & Statements](./Biz-Post-Trade-Reporting.md)
-- [Reconciliation](./Biz-Post-Trade-Reconciliation.md)
 
 # Developer Guide
 
