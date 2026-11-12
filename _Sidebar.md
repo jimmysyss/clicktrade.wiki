@@ -44,3 +44,47 @@
 - [Alerting & Incident Response](./Ops-Alerting.md)
 - [Runbooks](./Ops-Runbooks.md)
 - [Disaster Recovery & Backup](./Ops-Disaster-Recovery.md)
+
+# Business Functional Specification
+
+- [Overview](./Business-Functional-Overview.md)
+
+## Pre-Trade
+- [Client Onboarding & KYC](./Biz-Pre-Trade-Client-Onboarding.md)
+- [Portfolio & Position Management](./Biz-Pre-Trade-Portfolio.md)
+- [Order Entry & Validation](./Biz-Pre-Trade-Order-Entry.md)
+- [Compliance & Pre-Trade Checks](./Biz-Pre-Trade-Compliance.md)
+- [Pricing & RFQ](./Biz-Pre-Trade-Pricing-RFQ.md)
+
+## At-Trade
+- [Order Routing & Execution](./Biz-At-Trade-Order-Routing.md)
+- [Trade Capture & Confirmation](./Biz-At-Trade-Trade-Capture.md)
+- [Allocation & Block Trades](./Biz-At-Trade-Allocation.md)
+- [Post-Trade Handoff](./Biz-At-Trade-Handoff.md)
+
+## Post-Trade
+- [Settlement & Custody](./Biz-Post-Trade-Settlement.md)
+- [Corporate Actions](./Biz-Post-Trade-Corporate-Actions.md)
+- [Fees & Billing](./Biz-Post-Trade-Fees-Billing.md)
+- [Reporting & Statements](./Biz-Post-Trade-Reporting.md)
+- [Reconciliation](./Biz-Post-Trade-Reconciliation.md)
+
+# Developer Guide
+
+- [Getting Started](./Dev-Getting-Started.md)
+
+## Build & Run
+- [Local Development Setup](./Dev-Local-Setup.md)
+- [Building & Testing](./Dev-Building-Testing.md)
+- [Coding Standards & Conventions](./Dev-Coding-Standards.md)
+
+## APIs & SDKs
+- [API Overview](./Dev-API-Overview.md)
+- [Authentication for Developers](./Dev-Auth.md)
+- [SDK Reference](./Dev-SDK.md)
+- [Webhooks & Event Notifications](./Dev-Webhooks.md)
+
+## Deployment & Operations
+- [Deploying to Kubernetes](./Dev-Deploy-K8s.md)
+- [CI/CD Pipelines](./Dev-CICD.md)
+- [Troubleshooting](./Dev-Troubleshooting.md)
