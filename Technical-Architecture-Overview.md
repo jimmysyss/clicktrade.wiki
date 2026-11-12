@@ -36,6 +36,15 @@ The following is the initial requirement brief for the ClickTrade Private Bank /
   - **Notification / Fire-and-Forget** — asynchronous, event-driven communication where the caller does not wait.
 - Patterns and transport choices (message broker, HTTP, gRPC, etc.) will be selected per integration scenario.
 
+### 5. API Contract — Web UI to Spring Server
+
+- **Specification format:** OpenAPI (formerly Swagger).
+- **Direction:** Spring Server exposes the contract; Web UI consumes it.
+- **Documentation:** Java annotations on Spring controllers (e.g., `springdoc-openapi` / `springfox`), not hand-written YAML.
+- **Generation:** OpenAPI spec generated automatically from the annotated Java code at build time.
+- **Organization:** Endpoints grouped functionally (tags / grouping by business domain, e.g., Pre-Trade, At-Trade, Post-Trade, Reference Data, Tenant Administration).
+- **Implication:** Controller methods, DTOs, and error responses must be annotated consistently so the generated spec is accurate and consumable by the Web UI (and potentially client SDK generation).
+
 ## Open Decisions (to discuss next)
 
 | Area | Open Question | Why It Matters |
@@ -46,6 +55,7 @@ The following is the initial requirement brief for the ClickTrade Private Bank /
 | Local Caching | Web Worker scope — read cache, write-through cache, or full offline queue? | Affects consistency model with the backend. |
 | PostgreSQL | Which entities need JSONB vs normalized columns? Which search fields need full-text indexes? | Drives schema design and query performance. |
 | Integration | Sync RPC vs fire-and-forget per integration partner (market data, execution venues, custodians, FX)? | Drives transport selection (HTTP/gRPC vs Kafka/RabbitMQ/etc.). |
+| OpenAPI | Annotation library (springdoc-openapi vs springfox), grouping/tags convention, client codegen? | Affects spec accuracy, Web UI consumption, and JHipster upgrade compatibility. |
 
 ## Next Areas to Drill Into
 
@@ -54,6 +64,7 @@ The following is the initial requirement brief for the ClickTrade Private Bank /
 3. **API design** — REST vs GraphQL vs gRPC for internal/external clients; versioning strategy.
 4. **Authentication & authorization** — OIDC/OAuth2, tenant-scoped roles, JHipster's built-in security vs custom.
 5. **Integration pattern catalog** — concrete patterns (Message Channel, Publish-Subscribe, Request-Reply, etc.) mapped to integration partners.
+6. **API contract** — OpenAPI annotation conventions, functional grouping/tags, versioning strategy, and whether to generate client code for the Web UI.
 
 ---
 
