@@ -51,6 +51,9 @@
 
 - [Overview](./Technical-Architecture-Overview.md)
 
+## Technology Stack & Tooling
+- [JHipster Capability Assessment](./Tech-Stack-JHipster-Assessment.md)
+
 ## Multi-Tenancy & Identity
 - [Tenant Model & Isolation](./Tenancy-Model-Isolation.md)
 - [Identity, Authentication & Authorization](./Tenancy-Identity-Authz.md)
